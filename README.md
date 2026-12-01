@@ -3,6 +3,14 @@
 ## Project Overview
 An end-to-end data quality validation and credit risk analytics pipeline built using **R (RStudio)**, **SQL**, **Power BI**, and **Microsoft Excel (Pivot Tables, Slicers & VBA Macros)**. This project demonstrates automated anomaly detection, data standardization, portfolio risk segmentation, and executive BI dashboarding on a 1,025-record consumer loan dataset.
 
+## Dashboard Previews
+
+### Power BI Executive Dashboard
+![Power BI Credit Risk Dashboard](./powerbi_dashboard_preview.png)
+
+### Excel Automated KPI & Macro Dashboard
+![Excel Automated KPI Dashboard](./excel_dashboard_preview.png)
+
 ## Pipeline Architecture & Files
 1. **`00_generate_raw_data.R` & `raw_loan_portfolio.csv`**: Simulates a 1,025-record raw ingestion dataset containing real-world pipeline defects (duplicate IDs, missing values, invalid ages/credit scores, negative loan amounts, and extreme interest rate outliers).
 2. **`01_data_quality_and_risk_audit.R` & `clean_loan_portfolio.csv`**:
@@ -16,4 +24,3 @@ An end-to-end data quality validation and credit risk analytics pipeline built u
 ## Key Business Insights
 - **Data Integrity:** Automated validation isolated and removed **77 corrupted/duplicate records (~7.5% defect rate)** prior to BI reporting, preventing skewed interest-rate and exposure metrics.
 - **Portfolio Risk Distribution:** Out of **948 clean loans**, **348 loans (\$6.65M exposure)** fall into the **High Risk** tier, **470 loans (\$8.86M exposure)** into **Medium Risk**, and **130 loans (\$2.36M exposure)** into **Low Risk**.
-
